@@ -1,0 +1,47 @@
+.input-container {
+  display: flex;
+  gap: 10px; 
+  margin-bottom: 30px;
+}
+
+input {
+  flex-grow: 1; 
+  padding: 15px;
+  border: 2px solid #e0e6ed; 
+  border-radius: 12px; 
+  font-size: 1rem;
+  transition: all 0.3s ease; 
+  outline: none; 
+}
+
+input:focus {
+  border-color: #3498db; 
+  box-shadow: 0 0 10px rgba(52, 152, 219, 0.2); 
+}
+
+input::placeholder {
+  color: #bdc3c7; 
+}
+
+button {
+  padding: 15px 25px;
+  background-color: #3498db; 
+  color: white;
+  border: none;
+  border-radius: 12px; 
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease; 
+  box-shadow: 0 4px 6px rgba(52, 152, 219, 0.2); 
+}
+
+button:hover {
+  background-color: #2980b9; 
+  transform: translateY(-2px); 
+  box-shadow: 0 6px 12px rgba(52, 152, 219, 0.3);
+}
+
+button:active {
+  transform: translateY(1px); 
+}
